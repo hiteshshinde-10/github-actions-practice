@@ -1,0 +1,17 @@
+
+# Workflow name
+name: Hello
+
+# Trigger
+on:
+  workflow_dispatch: 
+
+# Jobs
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    # Steps
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Everyone"
